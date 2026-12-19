@@ -1,6 +1,7 @@
 # Material Studio UI — Canonical Design System Specification
 
 > **Single Source of Truth for All Applications & Coding Agents.**
+> Repository: **https://github.com/enc0dex264/material-ui**
 > Aesthetic: **Google Material Design 3 (M3) + Gemini Minimalism**
 > Palette: **Deep Enterprise Blue (Primary) + Deep Enterprise Teal (Secondary)**
 > Stack: **Next.js (App Router) + TypeScript + Tailwind CSS v4**

@@ -9,7 +9,7 @@ description: >-
 ## 1. Starting a New Application (Zero-Boilerplate Cloning)
 
 Never run a blank `create-next-app` and invent styles from scratch. Instead:
-- Clone Aman's **Material Studio UI** starter template (local canonical copy: `/Users/aman/.gemini/antigravity/scratch/material-studio-ui` or its GitHub template repo).
+- Clone Aman's **Material Studio UI** starter template from GitHub (`https://github.com/enc0dex264/material-ui`) or copy local `/Users/aman/.gemini/antigravity/scratch/material-studio-ui`.
 - Preserve `src/styles/tokens.css`, `src/app/globals.css`, `src/components/ui/`, `scripts/check-ui-compliance.mjs`, `DESIGN_SYSTEM.md`, `AGENTS.md`, `GEMINI.md`, `CLAUDE.md`, and `.agents/hooks.json`.
 - Replace `src/app/page.tsx` and app routes with the target app's domain screens.
 

@@ -26,7 +26,11 @@ Open [http://localhost:3000](http://localhost:3000) to explore all four interact
 
 ## How to Use for Every Future App
 
-1. **Use this repo as a GitHub Template** (or clone it) whenever starting a new Next.js application.
+1. **Use this repo as a GitHub Template** (`https://github.com/enc0dex264/material-ui`) or clone it whenever starting a new Next.js application:
+   ```bash
+   git clone https://github.com/enc0dex264/material-ui.git my-new-app
+   cd my-new-app && rm -rf .git && git init && npm install
+   ```
 2. **Keep** `src/styles/tokens.css`, `src/app/globals.css`, `src/components/ui/`, `scripts/check-ui-compliance.mjs`, `DESIGN_SYSTEM.md`, `AGENTS.md`, `GEMINI.md`, `CLAUDE.md`, and `.agents/`.
 3. **Replace** `src/app/page.tsx` and routes with your new app's screens—every coding agent will automatically follow the exact same UI language.
 4. **Install global Antigravity rules on any machine** (so even scratch projects follow this UI):
