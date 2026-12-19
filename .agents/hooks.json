@@ -1,0 +1,23 @@
+{
+  "material-studio-ui-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/ui-guard.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./hooks/ui-guard.mjs",
+        "timeout": 15
+      }
+    ]
+  }
+}

@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Material Studio UI
 
-## Getting Started
+Canonical **Google Material Design 3 + Gemini-inspired** Design System, Next.js App Router starter template, and agent-enforced UI guardrail suite.
 
-First, run the development server:
+- **Aesthetic:** Minimalist Google Material 3 tonal surface architecture (`#F0F4F9` Light / `#131314` & `#1E1F20` Gemini Dark)
+- **Brand Palette:** Deep Enterprise Blue (`#0B57D0` / `#A8C7FA`) + Deep Enterprise Teal (`#006A6A` / `#6BD8D8`)
+- **Official Google Assets:** `Google Sans Flex`, `JetBrains Mono`, and `Material Symbols Rounded`
+- **Stack:** Next.js (App Router) + React 19 + TypeScript + Tailwind CSS v4
+
+---
+
+## Quick Start
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to explore all four interactive views:
+- `/` — **Workspace Demo** (Gemini-style AI Prompt Composer, KPI cards, filterable DataTable, M3 Side Sheet)
+- `/components` — **Complete Component Catalog** (all 24 primitives in Light & Dark modes)
+- `/tokens` — **Design Tokens, Typography, Shape Scale & Material Symbols Browser**
+- `/patterns` — **Golden App Patterns** (Conversational AI Studio & Enterprise Settings Form)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## How to Use for Every Future App
 
-## Learn More
+1. **Use this repo as a GitHub Template** (or clone it) whenever starting a new Next.js application.
+2. **Keep** `src/styles/tokens.css`, `src/app/globals.css`, `src/components/ui/`, `scripts/check-ui-compliance.mjs`, `DESIGN_SYSTEM.md`, `AGENTS.md`, `GEMINI.md`, `CLAUDE.md`, and `.agents/`.
+3. **Replace** `src/app/page.tsx` and routes with your new app's screens—every coding agent will automatically follow the exact same UI language.
+4. **Install global Antigravity rules on any machine** (so even scratch projects follow this UI):
+   ```bash
+   ./scripts/install-global-agent-rules.sh
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Enforcement & Guardrails
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Every change is checked deterministically across three layers:
 
-## Deploy on Vercel
+1. **Compliance CLI (`npm run check:ui`):** Fails if any file outside `src/styles/tokens.css` uses raw hex colors or default Tailwind color palettes, uses raw `<button>`/`<input>`/`<select>`/`<textarea>`/`<table>` outside `src/components/ui/`, or imports competing UI/icon libraries.
+2. **Antigravity Lifecycle Hooks (`.agents/hooks.json`):** Blocks non-compliant edits *before* they land (`PreToolUse`) and verifies full compliance before an agent finishes (`Stop`).
+3. **Cross-Agent Specs:** `DESIGN_SYSTEM.md`, `AGENTS.md`, `GEMINI.md`, and `CLAUDE.md` ensure consistent behavior across Antigravity, Claude Code, Cursor, and Codex.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Run the full verification suite anytime:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npm run verify
+```
